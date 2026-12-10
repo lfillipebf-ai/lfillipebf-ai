@@ -33,8 +33,6 @@ Aplicação demonstrativa para gerenciamento de chamados de suporte, reunindo in
 - [Sistema de Pedidos API](https://github.com/lfillipebf-ai/sistema-pedidos-api) — API REST em Java e Spring Boot, com PostgreSQL, JPA, regras de negócio para pedidos e controle transacional de estoque.
 - [Sistema de Cadastro de Alunos](https://github.com/lfillipebf-ai/Sistema-Cadastro-De-alunos) — aplicação de terminal em C com structs, modularização, validação de entradas, persistência em arquivo e testes automatizados.
 
-Os projetos apresentam diferentes conteúdos estudados e tecnologias aplicadas em atividades acadêmicas e de portfólio; não representam domínio profissional de todas as ferramentas listadas.
-
 ## Formação
 
 **Bacharelado em Sistemas de Informação**  
