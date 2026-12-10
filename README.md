@@ -48,7 +48,7 @@ UniLaSalle RJ — 3º período.
 
 - **Portfólio:** [lfillipebf-ai.github.io/portfolio](https://lfillipebf-ai.github.io/portfolio/)
 - **Estudos de caso:** [Projetos detalhados](https://lfillipebf-ai.github.io/portfolio/portfolio-3periodo/)
-- **LinkedIn:** [Luis Fillipe Backer Faria](https://www.linkedin.com/in/luis-fillipe-backer-faria-bb8101303/)
+- **LinkedIn:** [Luis Fillipe Backer Faria](https://www.linkedin.com/in/luis-fillipe-backer-faria/)
 - **E-mail:** [lfillipebf@gmail.com](mailto:lfillipebf@gmail.com)
 
 ---
